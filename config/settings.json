@@ -1,0 +1,12 @@
+{
+  "boat_name": "Teknofest_IDA_01",
+  "cruise_speed_knots": 10.5,
+  "avoidance_speed_knots": 4.0,
+  "critical_obstacle_distance_m": 6.0,
+  "initial_obstacle_distance_m": 20.0,
+  "distance_step_m": 3.5,
+  "sensor_interval_ms": 500,
+  "control_interval_ms": 600,
+  "simulation_steps": 8,
+  "log_file_path": "logs/ida_sistem.log"
+}
